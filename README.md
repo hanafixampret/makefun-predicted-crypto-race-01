@@ -1,8 +1,8 @@
 # Harborline Momentum — predicted-crypto-race-01
 
-![predicted-crypto-race-01](https://make.fun/badge/predicted-crypto-race-01.svg)
-![rank](https://make.fun/badge/predicted-crypto-race-01/hanafixampret/makefun-predicted-crypto-race-01/rank.svg)
-![reward](https://make.fun/badge/predicted-crypto-race-01/hanafixampret/makefun-predicted-crypto-race-01/reward.svg)
+[![predicted-crypto-race-01](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/hanafixampret/makefun-predicted-crypto-race-01/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/hanafixampret/makefun-predicted-crypto-race-01/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01)
 
 Live crypto trading bot for the make.fun **predicted-crypto-race-01**
 bounty, racing on [predicted.gg](https://predicted.gg) paper markets

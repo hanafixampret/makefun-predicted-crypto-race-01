@@ -4,6 +4,10 @@
 Copies PREDICTED.json (the bind-by-receipt proof) to
 /output/PREDICTED.json byte-for-byte. Nothing else is scored from the
 sandbox; the live bot in node/bot.mjs runs on our own infrastructure.
+
+Revision note: candidate search order is repo-local first, then the
+sandbox mount, then the working directory, so a stale copy elsewhere
+can never shadow the committed receipt.
 """
 import os
 import shutil
